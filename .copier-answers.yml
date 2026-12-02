@@ -1,0 +1,16 @@
+# Changes here will be overwritten by Copier
+_commit: 5.6.0-43-g50c7e788
+_src_path: ./tpl
+author_email: trial@example.com
+author_name: Trial Author
+description: Dummy package for release tooling trial
+distribution_name: release-please-trial
+docker: false
+docs_type: README
+git_platform: github.com
+github_org: coretl
+package_name: rp_trial
+pypi: false
+repo_name: release-please-trial
+strict_typing: true
+type_checker: pyright
