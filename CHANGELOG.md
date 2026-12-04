@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.2.0](https://github.com/coretl/release-please-trial/compare/v0.1.0...v0.2.0) (2026-12-04)
+
+
+### ⚠ BREAKING CHANGES
+
+* second migration note.
+
+### Features
+
+* second breaking change ([#10](https://github.com/coretl/release-please-trial/issues/10)) ([b30933a](https://github.com/coretl/release-please-trial/commit/b30933aa88644aee931899c28884ef9c59bfab27))
+
 ## 0.1.0 (2026-12-04)
 
 
