@@ -1,1 +1,2 @@
-def hello() -> str: return "hello"
+def hello() -> str:
+    return "hello"
